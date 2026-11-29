@@ -198,7 +198,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Minecraft · Updated 2026-11-28 · Shared under the MIT License*
+*Minecraft · Updated 2026-11-29 · Shared under the MIT License*
 
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-29*
